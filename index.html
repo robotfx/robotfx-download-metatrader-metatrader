@@ -1,0 +1,156 @@
+<div class="post-body post-content">
+<p>Although Metatrader 5 has been launched a while ago, MetaTrader 4 is still the most powerful and convenient tool for technical analysis and trading in the markets. Due to its performance and stability, but also the multitude of indicators and expert advisors available for it, we recommend using MetaTrader 4 rather than MetaTrader 5.</p><table align="center" cellpadding="0" cellspacing="0" class="tr-caption-container" style="margin-left: auto; margin-right: auto;"><tbody><tr><td style="text-align: center;"><span style="margin-left: auto; margin-right: auto;"><a href="https://www.instaforex.com/downloads/itc4setup.exe?x=KUCB" rel="nofollow" target="_blank"><img alt="Download MetaTrader 4" border="0" data-original-height="140" data-original-width="400" loading="lazy" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEimJrhqtIb8v1pWE73_Xfn5nsGu1UoKAU2e22Us2XE9maA-eHqUUwkZyDHFdag4LD9_R9qyntlz-zvFoHWgjYO08pi23qwUygOTzTb0hVogtC4hFGBw9A4Sy2JSxy1tjqFZyGMIv8bpy-tybYnBjbVCvMUPTa2buaaJUYU-yFJ6anBr_z7z8WDkakJV-A/s16000-rw/metatrader.jpg" title="Download MetaTrader 4"/></a></span></td></tr><tr><td class="tr-caption" style="text-align: center;"><a href="https://www.instaforex.com/downloads/itc4setup.exe?x=KUCB" rel="nofollow" target="_blank"><b><span style="font-size: medium;">Click to download MetaTrader 4</span></b></a></td></tr></tbody></table><br/><p><br/></p>
+<script>
+//<![CDATA[
+document.addEventListener('DOMContentLoaded', function () {
+    // --- PART 1: Remove links to nonexistent anchors ---
+    const linkshDiv = document.querySelector('.linksh');
+    if (linkshDiv) {
+        const links = linkshDiv.querySelectorAll('a');
+        links.forEach(link => {
+            const href = link.getAttribute('href');
+            if (href && href.startsWith('#')) {
+                const targetId = href.substring(1);
+                const targetElement = document.getElementById(targetId);
+                if (!targetElement) {
+                    link.style.display = 'none';
+                }
+            }
+        });
+    }
+
+    // --- PART 2: Lazy-load YouTube iframe ---
+    const container = document.querySelector('.youtube-lazy');
+    if (!container) return;
+
+    const videoId = container.getAttribute('data-video-id');
+    const si = container.getAttribute('data-si');
+
+    function createIframe(src = null) {
+        if (container.querySelector("iframe")) return;
+
+        const iframe = document.createElement("iframe");
+        iframe.setAttribute("width", "560");
+        iframe.setAttribute("height", "315");
+        iframe.setAttribute("frameborder", "0");
+        iframe.setAttribute("allowfullscreen", "");
+        iframe.setAttribute("loading", "lazy");
+        iframe.setAttribute("title", "YouTube video player");
+        iframe.setAttribute("referrerpolicy", "strict-origin-when-cross-origin");
+        iframe.setAttribute("allow", "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share");
+        iframe.setAttribute("name", "youtubeframe");
+        iframe.src = src || `https://www.youtube.com/embed/${videoId}?autoplay=1&si=${encodeURIComponent(si)}`;
+
+        container.innerHTML = "";
+        container.appendChild(iframe);
+    }
+
+    function scrollToIframeCenter() {
+        container.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+
+    // On thumbnail click
+    container.addEventListener("click", () => {
+        createIframe();
+        scrollToIframeCenter();
+    });
+
+    // On ▶️ link click
+    document.querySelectorAll('a[target="youtubeframe"]').forEach(link => {
+        link.addEventListener("click", (e) => {
+            const iframeExists = container.querySelector("iframe");
+            if (!iframeExists) {
+                e.preventDefault();
+                createIframe(link.href);
+                setTimeout(() => {
+                    window.open(link.href, "youtubeframe");
+                    scrollToIframeCenter();
+                }, 200);
+            } else {
+                scrollToIframeCenter();
+            }
+        });
+    });
+});
+//]]>
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Download MetaTrader",
+  "url": "https://www.robotfx.org/p/download-metatrader.html",
+  "description": "Although Metatrader 5 has been launched a while ago, MetaTrader 4 is still the most powerful and convenient tool for technical analysis and trading in the markets. Due to its performance and stabilit&#8230;",
+  "operatingSystem": "MetaTrader 4, MetaTrader 5 (Windows, macOS, Linux with Wine/VM)",
+  "applicationCategory": "https://schema.org/FinanceApplication",
+  "applicationSuite": "MetaTrader",
+  
+    
+      "screenshot": {
+        "@type": "ImageObject",
+        "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEimJrhqtIb8v1pWE73_Xfn5nsGu1UoKAU2e22Us2XE9maA-eHqUUwkZyDHFdag4LD9_R9qyntlz-zvFoHWgjYO08pi23qwUygOTzTb0hVogtC4hFGBw9A4Sy2JSxy1tjqFZyGMIv8bpy-tybYnBjbVCvMUPTa2buaaJUYU-yFJ6anBr_z7z8WDkakJV-A/w1200-h630-p-k-no-nu/metatrader.jpg"
+      },
+    
+  
+  "publisher": {
+    "@type": "Organization",
+    "name": "RobotFX Team",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://blogger.googleusercontent.com/img/a/AVvXsEjqDhYXLdZI2Hzi6vkQ2pnPz20A0rNyP3HTYoia8-RUD3170pCSfv77ACpX05KJt2iIgwDcm6N79AqUxzKoAFgIupT-XgEC9rzlwDH4hBMKDACgfLPjg2UaySbCEQUW9mZnMlHq_n0q4WC8juOoEAtodFyQcP_M0J9fxW3c3UUy6z7L9oYzcOgG-anlGA=s128-e365-rw"
+    }
+  },
+  "datePublished": "2023-02-03T10:15:00-08:00",
+  "dateModified": "2023-02-03T10:15:00-08:00",
+  "offers": {
+    "@type": "Offer",
+    "availability": "https://schema.org/InStock",
+    "price": "0",
+    "priceCurrency": "USD",
+    "url": "https://www.robotfx.org/p/download-metatrader.html"
+  },
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "5",
+    "reviewCount": "1"
+  },
+  "review": [
+    
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "name": "How to use Download MetaTrader",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "name": "Functions",
+      "text": "Explore the core functions of the Download MetaTrader."
+    },
+    {
+      "@type": "HowToStep",
+      "name": "Charts",
+      "text": "Check the charts to see Download MetaTrader examples and understand how it works."
+    },
+    {
+      "@type": "HowToStep",
+      "name": "Settings",
+      "text": "Adjust the Download MetaTrader settings according to the instructions and your preferences."
+    },
+    {
+      "@type": "HowToStep",
+      "name": "Videos",
+      "text": "Watch tutorial videos for a better understanding of how Download MetaTrader works."
+    },
+    {
+      "@type": "HowToStep",
+      "name": "Download",
+      "text": "Download the Download MetaTrader and copy it in the MetaTrader folder."
+    }
+  ]
+}
+</script>
+</div>
